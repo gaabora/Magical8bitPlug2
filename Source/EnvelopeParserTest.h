@@ -9,7 +9,7 @@
 */
 
 #pragma once
-#include "../JuceLibraryCode/JuceHeader.h"
+#include <JuceHeader.h>
 #include "FrameSequence.h"
 #include "FrameSequenceParser.h"
 #include "FrameSequenceParseErrors.h"

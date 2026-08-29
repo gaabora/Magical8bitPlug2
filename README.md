@@ -13,18 +13,20 @@ Upon rewriting from scratch I set the base to [JUCE](https://juce.com/). Thanks 
 
 To build from the source:
 
-- Get [Projucer](https://shop.juce.com/get-juce) (JUCE IDE)
-- Setup your native development environment(ex. XCode for Mac, VisualStudio for Windows)
-- Open magical8bitPlug2-juce.jucer with Projucer
-- Select the native IDE and export
-- Build
+- Install CMake 3.22 or newer and a native C++ development environment, such as Xcode, Visual Studio, GCC, or Clang.
+- Get the JUCE submodule: `git submodule update --init --recursive`
+- Configure the project: `cmake -S . -B Builds -DCMAKE_BUILD_TYPE=Release`
+- Build the project: `cmake --build Builds --config Release`
+
+The build output is in `Builds/Magical8bitPlug2_artefacts/Release`.
+
+GitHub Actions builds VST3 and Standalone packages for Linux, macOS, and Windows. The macOS package also contains AU. A tag that starts with `v`, such as `v1.1.0`, creates a GitHub Release with all three packages.
 
 # License
 
 This software is released under GPL v3 license.
 
-Although this plugin satisfies the condition of JUCE's [Personal License](https://juce.com/juce-5-license), I chose GPL by my own decision. This is sort of a backup for me just in case it breaks that condition. As the plugin is a not a kind of library that can be a core part of other product, I believe there will be very little concern about "copyleft contamination".
-In other words, my choice is not based on a strong belief on the copyleft and it can be changed if there are any positive reasons to do that.
+This project uses JUCE 7.0.12 under the GPLv3 option.
 
 See [LICENSE](./LICENSE) for details.
 

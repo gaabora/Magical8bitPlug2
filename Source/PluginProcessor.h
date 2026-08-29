@@ -10,7 +10,7 @@
 
 #pragma once
 
-#include "../JuceLibraryCode/JuceHeader.h"
+#include <JuceHeader.h>
 #include "Settings.h"
 #include "Voices.h"
 #include "CustomSynth.h"
